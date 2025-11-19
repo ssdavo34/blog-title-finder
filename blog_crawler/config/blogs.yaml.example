@@ -1,0 +1,43 @@
+# 블로그 크롤러 설정 파일
+# 이 파일을 blogs.yaml로 복사한 후 실제 블로그 정보로 수정하세요
+
+blogs:
+  # 티스토리 블로그
+  - name: "내 티스토리 투자 블로그"
+    platform: "tistory"
+    url: "https://myinvest.tistory.com"
+    active: true
+    extra_config:
+      delay: 1  # 요청 간 딜레이 (초)
+
+  # 워드프레스 블로그
+  - name: "워드프레스 계산기 블로그"
+    platform: "wordpress"
+    url: "https://mycalcblog.com"
+    active: true
+    extra_config:
+      delay: 1
+
+  # 네이버 블로그
+  - name: "네이버 대출상담 블로그"
+    platform: "naver"
+    url: "https://blog.naver.com/myloan"
+    active: true
+    extra_config:
+      delay: 2  # 네이버는 조금 더 긴 딜레이 권장
+
+  # 구글 블로그스팟
+  - name: "Blogspot 건강 블로그"
+    platform: "blogger"
+    url: "https://healthtips.blogspot.com"
+    active: true
+    extra_config:
+      delay: 1
+
+  # 경쟁 블로그 모니터링 (비활성화 예시)
+  - name: "경쟁사 블로그"
+    platform: "tistory"
+    url: "https://competitor.tistory.com"
+    active: false  # 크롤링하지 않음
+    extra_config:
+      delay: 1
